@@ -4,10 +4,10 @@ Input APK: `iDroid-plus-0.10.3.apk`
 Input SHA-256: `265c34bdb93025a7cadd6e2034408c3c69c68a528cfaf14c41a76f197b53c1f1`
 
 Latest output APK: `iDroid++.apk`
-Latest SHA-256: `2dfb88d9b7f6559f90257f9c10e2a0a6c3d52df3337794c3320dd85da2541db0`
-Latest size: `30,618,732` bytes
+Latest SHA-256: `b4bba57b91ab5cad9a738a0f6c5f8f5b5fa88d13a398d71995a3cfd86b81e039`
+Latest size: `30,631,020` bytes
 
-Earlier superseded build: `iDroid++-0.10.3-kernel-4.14.apk`, SHA-256 `a97776faad6032336a42ad868350880c08b76cd8524fb36d2f2e7b9df8966d9c`.
+Earlier superseded builds: rounded-icon build SHA-256 `2dfb88d9b7f6559f90257f9c10e2a0a6c3d52df3337794c3320dd85da2541db0`; original patched build SHA-256 `a97776faad6032336a42ad868350880c08b76cd8524fb36d2f2e7b9df8966d9c`.
 
 Android package retained from upstream: `com.antutu.ABenchMark`; `versionName`: `0.10.3`, `versionCode`: `990`, ABI: `arm64-v8a`.
 
@@ -49,11 +49,12 @@ Android package retained from upstream: `com.antutu.ABenchMark`; `versionName`: 
 - File: `SettingsActivity.smali`; `SOURCE`, `UPSTREAM_SOURCE`, displayed labels and both source click handlers use `https://github.com/Chen178245/iDroid-plus-mod`.
 - `UpdateCheck.smali` and `UpdateSite.smali` still contain upstream release API URLs, but the launch update prompt is disabled and those endpoints are not opened from the About source entry.
 
-## 9. Launcher icon changed from a black square to masked launcher icons
+## 9. Launcher icon changed from a black square to masked, enlarged launcher icons
 
 - Files: `AndroidManifest.xml` and `res/mipmap-*/ic_launcher.png` / `ic_launcher_round.png`.
-- Density-specific rounded-square and circular PNG icons were added, `android:roundIcon` was declared, and the unmasked adaptive black-square presentation was removed.
-- Limitation: this masks the icon outline; it does not change CPU, GPU, storage or firmware compatibility limits.
+- Density-specific rounded-square and circular PNG icons were added; `android:roundIcon` was declared. The original adaptive-icon XML was removed from the launcher resource configuration. The robot/Apple artwork inside the icon is scaled to about `1.18×` to reduce empty margin and make the Android robot appear larger.
+- Effect: the launcher uses transparent-corner masked PNGs instead of showing the upstream adaptive icon as an unmasked black square, and the inner artwork is less small/blurry at common launcher sizes.
+- Limitation: this masks the icon outline and enlarges the existing artwork; it does not change CPU, GPU, storage or firmware compatibility limits.
 
 ## 10. Distribution filename
 
