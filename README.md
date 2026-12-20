@@ -1,0 +1,45 @@
+# iDroid++ 0.10.3 — unofficial patched source notes
+
+English summary: this public repository records the patches, checksums, attribution and build notes for an unofficial debug-signed modification based on upstream **iDroid-plus** and **iDroid**. It does **not** include Apple firmware; firmware is downloaded by the app from Apple servers under Apple’s license terms.
+
+> [!WARNING]
+> Experimental modification for testing only. It is not affiliated with, endorsed by, or supported by Apple, Google, tiann, hmascs, or the upstream iDroid project.
+
+## Repository contents
+
+- `PATCHES.md` — every patch, affected Smali/resource file, behavior and limitation.
+- `release/SHA256SUMS.txt` — SHA-256 checksums for the patched APK and original input APK.
+- `LEGAL.md` — upstream attribution, license and trademark note.
+- `scripts/push-to-github.sh` — optional local script for pushing a full Apktool-decoded bundle and attaching the APK to a GitHub Release.
+
+The full Apktool-decoded bundle (`smali/`, `res/`, manifest, upstream `LICENSE`/`NOTICES`, and patched APK) was packaged locally as:
+
+- Archive: `iDroid-plus-mod-github-bundle.zip`
+- SHA-256: `3d2dcde69d8f8c39c86006796380e08718185d3a3ce076d765895f22571c187f`
+- Delivery mirror: <https://aka.doubaocdn.com/s/Crf3AUqGaL>
+
+The GitHub connector available in this session exposes Git file creation but does not expose a binary Release-asset upload tool. The APK is therefore not committed as a Git object; use the archive/checksum above or attach the APK manually to a GitHub Release.
+
+## Upstream attribution
+
+- Upstream iDroid: <https://github.com/tiann/iDroid>
+- iDroid-plus: <https://github.com/hmascs/iDroid-plus>
+- Upstream website: <https://idroid.run>
+
+iDroid, Apple, iPhone, iPad, Apple Watch, macOS, watchOS, iPadOS and other names or trademarks belong to their respective owners. The upstream code license does not grant rights to those names or icons.
+
+## Repackaging note
+
+The full bundle is **decompiled Smali**, not the original Gradle Java source tree. To rebuild an APK from it you need:
+
+- Java 11;
+- Apktool 2.10.0;
+- Android SDK build-tools `zipalign` and `apksigner`.
+
+The supplied APK is signed with a local debug key for testing only. It must not be treated as an official or release-signed build.
+
+## Firmware and compatibility
+
+The app does not ship iOS, iPadOS, macOS or watchOS firmware. The guest firmware is downloaded from Apple servers during setup.
+
+The patches relax some setup gates and adjust local download behavior. They do **not** add missing CPU instructions, increase physical RAM, create extra storage, or remove the real CPU/storage limits of the Android device.

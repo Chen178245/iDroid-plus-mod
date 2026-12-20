@@ -1,0 +1,5 @@
+# iDroid++ patched release APK
+a97776faad6032336a42ad868350880c08b76cd8524fb36d2f2e7b9df8966d9c  iDroid++-0.10.3-kernel-4.14.apk
+
+# Original unmodified iDroid-plus 0.10.3 input APK
+265c34bdb93025a7cadd6e2034408c3c69c68a528cfaf14c41a76f197b53c1f1  iDroid-plus-0.10.3.apk (original input; not included in this repository)
