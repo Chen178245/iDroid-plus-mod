@@ -9,6 +9,7 @@ English summary: this public repository records the patches, checksums, attribut
 
 - `PATCHES.md` — every patch, affected Smali/resource file, behavior and limitation.
 - `release/SHA256SUMS.txt` — SHA-256 checksums for the patched APK and original input APK.
+- `release/APK.md` — visible APK download entry, mirror and checksum.
 - `LEGAL.md` — upstream attribution, license and trademark note.
 - `scripts/push-to-github.sh` — optional local script for pushing a full Apktool-decoded bundle and attaching the APK to a GitHub Release.
 
@@ -16,8 +17,8 @@ The full Apktool-decoded bundle (`smali/`, `res/`, manifest, upstream `LICENSE`/
 
 - Archive: `iDroid-plus-mod-github-bundle.zip`
 - SHA-256: `3d2dcde69d8f8c39c86006796380e08718185d3a3ce076d765895f22571c187f`
-- Bundle mirror: <https://aka.doubaocdn.com/s/aVDYkEUO2t>
-- Patched APK mirror: <https://aka.doubaocdn.com/s/47t3bG02U6>
+- Bundle mirror: <https://aka.doubaocdn.com/s/TrsLbp3IoV>
+- Patched APK mirror: <https://aka.doubaocdn.com/s/RDAd85krMW>
 
 The GitHub connector available in this session exposes Git file creation but does not expose a binary Release-asset upload tool. The APK and full decompiled source directory are therefore not committed as Git objects; use the archive/checksum above or attach them manually to a GitHub Release.
 
