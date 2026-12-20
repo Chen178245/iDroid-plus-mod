@@ -4,7 +4,7 @@ set -eu
 REPO=${REPO:-Chen178245/iDroid-plus-mod}
 BRANCH=${BRANCH:-main}
 RELEASE_TAG=${RELEASE_TAG:-v0.10.3-patched}
-APK="release/iDroid++-0.10.3-kernel-4.14.apk"
+APK="release/iDroid++.apk"
 
 if ! gh auth status >/dev/null 2>&1; then
   echo "GitHub CLI is not logged in. Run: gh auth login" >&2
