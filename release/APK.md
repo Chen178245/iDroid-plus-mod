@@ -3,8 +3,8 @@
 - Filename: `iDroid++.apk`
 - Size: `30,581,744` bytes
 - SHA-256: `ca8cf2fea829cb93a8d1719b0c34c93ac27a76f157989b73cfdefe2933220b26`
-- APK mirror: <https://aka.doubaocdn.com/s/xiemwQJmK3>
-- Full source + APK bundle: <https://aka.doubaocdn.com/s/r00S2BAF2M>
+- APK mirror: <https://aka.doubaocdn.com/s/6jgkHXX5Bj>
+- Full source + APK bundle: <https://aka.doubaocdn.com/s/YrFnypEUX3>
 - Bundle SHA-256: `2d05dc671c0b791b3dae33a11e9fea1abb8a353b299bc6d69f3b4cff464741d0`
 
 This APK is a debug-signed unofficial test build. It is not an official Apple, Google, tiann or hmascs release.
