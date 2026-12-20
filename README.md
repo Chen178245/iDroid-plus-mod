@@ -13,12 +13,13 @@ English summary: this public repository records the patches, checksums, attribut
 - `LEGAL.md` — upstream attribution, license and trademark note.
 - `scripts/push-to-github.sh` — optional local script for pushing a full Apktool-decoded bundle and attaching the APK to a GitHub Release.
 
-The full Apktool-decoded bundle (`smali/`, `res/`, manifest, upstream `LICENSE`/`NOTICES`, and patched APK) was packaged locally as:
+## Latest APK
 
-- Archive: `iDroid-plus-mod-github-bundle.zip`
-- SHA-256: `3d2dcde69d8f8c39c86006796380e08718185d3a3ce076d765895f22571c187f`
-- Bundle mirror: <https://aka.doubaocdn.com/s/TrsLbp3IoV>
-- Patched APK mirror: <https://aka.doubaocdn.com/s/RDAd85krMW>
+- Filename: `iDroid++.apk`
+- Size: `30,618,732` bytes
+- SHA-256: `2dfb88d9b7f6559f90257f9c10e2a0a6c3d52df3337794c3320dd85da2541db0`
+
+The full Apktool-decoded bundle (`smali/`, `res/`, manifest, upstream `LICENSE`/`NOTICES`, and patched APK) is packaged locally as `iDroid-plus-mod-github-bundle.zip`. Its checksum and delivery mirror are recorded in `release/APK.md`.
 
 The GitHub connector available in this session exposes Git file creation but does not expose a binary Release-asset upload tool. The APK and full decompiled source directory are therefore not committed as Git objects; use the archive/checksum above or attach them manually to a GitHub Release.
 
