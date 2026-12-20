@@ -16,9 +16,10 @@ The full Apktool-decoded bundle (`smali/`, `res/`, manifest, upstream `LICENSE`/
 
 - Archive: `iDroid-plus-mod-github-bundle.zip`
 - SHA-256: `3d2dcde69d8f8c39c86006796380e08718185d3a3ce076d765895f22571c187f`
-- Delivery mirror: <https://aka.doubaocdn.com/s/Crf3AUqGaL>
+- Bundle mirror: <https://aka.doubaocdn.com/s/aVDYkEUO2t>
+- Patched APK mirror: <https://aka.doubaocdn.com/s/47t3bG02U6>
 
-The GitHub connector available in this session exposes Git file creation but does not expose a binary Release-asset upload tool. The APK is therefore not committed as a Git object; use the archive/checksum above or attach the APK manually to a GitHub Release.
+The GitHub connector available in this session exposes Git file creation but does not expose a binary Release-asset upload tool. The APK and full decompiled source directory are therefore not committed as Git objects; use the archive/checksum above or attach them manually to a GitHub Release.
 
 ## Upstream attribution
 
