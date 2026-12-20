@@ -16,10 +16,10 @@ English summary: this public repository records the patches, checksums, attribut
 ## Latest APK
 
 - Filename: `iDroid++.apk`
-- Size: `30,631,020` bytes
-- SHA-256: `b4bba57b91ab5cad9a738a0f6c5f8f5b5fa88d13a398d71995a3cfd86b81e039`
+- Size: `30,581,744` bytes
+- SHA-256: `ca8cf2fea829cb93a8d1719b0c34c93ac27a76f157989b73cfdefe2933220b26`
 
-The full Apktool-decoded bundle (`smali/`, `res/`, manifest, upstream `LICENSE`/`NOTICES`, and patched APK) is packaged locally as `iDroid-plus-mod-github-bundle.zip`. Its checksum and delivery mirror are recorded in `release/APK.md`.
+The full Apktool-decoded bundle (`smali/`, `res/`, manifest, upstream `LICENSE`/`NOTICES`, and patched APK) is packaged locally as `iDroid-plus-mod-github-bundle.zip`. Its checksum and delivery mirror are recorded in `release/APK.md` after each release.
 
 The GitHub connector available in this session exposes Git file creation but does not expose a binary Release-asset upload tool. The APK and full decompiled source directory are therefore not committed as Git objects; use the archive/checksum above or attach them manually to a GitHub Release.
 
