@@ -4,10 +4,10 @@ Input APK: `iDroid-plus-0.10.3.apk`
 Input SHA-256: `265c34bdb93025a7cadd6e2034408c3c69c68a528cfaf14c41a76f197b53c1f1`
 
 Latest output APK: `iDroid++.apk`
-Latest SHA-256: `ca8cf2fea829cb93a8d1719b0c34c93ac27a76f157989b73cfdefe2933220b26`
+Latest SHA-256: `af9a9b7eceb34ac9e87d0291e843dad62116591da92e4b028f802d0756ee750e`
 Latest size: `30,581,744` bytes
 
-Earlier superseded builds: enlarged-icon build SHA-256 `b4bba57b91ab5cad9a738a0f6c5f8f5b5fa88d13a398d71995a3cfd86b81e039`; rounded-icon build SHA-256 `2dfb88d9b7f6559f90257f9c10e2a0a6c3d52df3337794c3320dd85da2541db0`; original patched build SHA-256 `a97776faad6032336a42ad868350880c08b76cd8524fb36d2f2e7b9df8966d9c`.
+Earlier superseded builds: phantom-check bypass build SHA-256 `ca8cf2fea829cb93a8d1719b0c34c93ac27a76f157989b73cfdefe2933220b26`; enlarged-icon build SHA-256 `b4bba57b91ab5cad9a738a0f6c5f8f5b5fa88d13a398d71995a3cfd86b81e039`; rounded-icon build SHA-256 `2dfb88d9b7f6559f90257f9c10e2a0a6c3d52df3337794c3320dd85da2541db0`; original patched build SHA-256 `a97776faad6032336a42ad868350880c08b76cd8524fb36d2f2e7b9df8966d9c`.
 
 Android package retained from upstream: `com.antutu.ABenchMark`
 `versionName`: `0.10.3`, `versionCode`: `990`, ABI: `arm64-v8a`.
@@ -81,7 +81,14 @@ Android package retained from upstream: `com.antutu.ABenchMark`
 - Effect: the Background setup step treats the child-process limit check as non-blocking, shows the lifted/non-warning state, and keeps `Next` available; on a later relaunch this state also lets the wizard skip the Background gate.
 - Limitation: this bypasses the App setup warning only. It does not grant ADB/root privileges or change Android's real `activity_manager` phantom-process monitoring. If the guest is later killed because the host enforces the process limit, the upstream developer-option or ADB commands are still required on the device.
 
-## 11. Distribution filename
+## 11. Welcome download-size estimate displayed as 5 GB
+
+- File: `apktool/smali/dev/idroid/panel/SetupActivity.smali`
+- Method: `deviceRow(Device, boolean)` passes `5,000,000,000` bytes to `Setup.bytes(J)` for the welcome-screen “需下载” estimate instead of calling `Device.downloadTotal()`.
+- Effect: iPhone, iPad, Mac and Watch rows all show `5.0 GB` in the welcome device list.
+- Limitation: this changes the welcome estimate only. The real IPSW `ipswSize`, member `sizes`, range offsets and integrity checks still use upstream values; the actual downloaded firmware and on-device preparation still consume their real network and storage requirements.
+
+## 12. Distribution filename
 
 - The delivered APK is named `iDroid++.apk`. Internal `versionName` remains `0.10.3` and `versionCode` remains `990`; the filename change does not change the internal app version.
 

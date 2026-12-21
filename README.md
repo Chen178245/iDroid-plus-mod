@@ -17,7 +17,7 @@ English summary: this public repository records the patches, checksums, attribut
 
 - Filename: `iDroid++.apk`
 - Size: `30,581,744` bytes
-- SHA-256: `ca8cf2fea829cb93a8d1719b0c34c93ac27a76f157989b73cfdefe2933220b26`
+- SHA-256: `af9a9b7eceb34ac9e87d0291e843dad62116591da92e4b028f802d0756ee750e`
 
 The full Apktool-decoded bundle (`smali/`, `res/`, manifest, upstream `LICENSE`/`NOTICES`, and patched APK) is packaged locally as `iDroid-plus-mod-github-bundle.zip`. Its checksum and delivery mirror are recorded in `release/APK.md` after each release.
 
